@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-rose-50 text-rose-950 font-sans leading-relaxed;
+    background-image:
+      radial-gradient(1200px 600px at 100% -10%, rgba(251, 207, 232, 0.55), transparent),
+      radial-gradient(900px 500px at -10% 110%, rgba(252, 231, 243, 0.6), transparent);
+    background-attachment: fixed;
+  }
+  ::selection {
+    @apply bg-rose-200 text-rose-950;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
